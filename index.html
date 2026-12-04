@@ -243,10 +243,12 @@ footer {
   }
 
   .shops {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 7px;
-    max-width: 100%;
-  }
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 7px;
+  width: 100%;
+  max-width: 100%;
+}
 
   .shop {
     padding: 7px 4px 12px;
