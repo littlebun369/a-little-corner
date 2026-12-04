@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Corner</title>
+  <style>
+    :root {
+      --cream: #f5f0e7;
+      --warm-white: #fffdf8;
+      --sage: #c5cbb7;
+      --rose: #b98789;
+      --wood: #c6a98b;
+      --brown: #786b5e;
+      --green: #8e9b91;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--brown);
+      font-family: Georgia, serif;
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 65px 20px 35px;
+    }
+
+    .welcome h1 {
+      font-size: 42px;
+      font-weight: normal;
+      margin: 0 0 12px;
+      letter-spacing: 2px;
+    }
+
+    .welcome p {
+      font-size: 15px;
+      color: #968a7e;
+      letter-spacing: 1px;
+    }
+
+    .street {
+      max-width: 1050px;
+      margin: 15px auto 50px;
+      padding: 30px 20px;
+      background: #e8dfd1;
+      border-radius: 150px 150px 18px 18px;
+      text-align: center;
+    }
+
+    .street-title {
+      font-size: 13px;
+      letter-spacing: 3px;
+      color: #9b8977;
+      margin: 15px 0 30px;
+    }
+
+    .shops {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .shop {
+      background: var(--warm-white);
+      padding: 25px 15px;
+      border-radius: 100px 100px 12px 12px;
+      border: 1px solid #d9cbb9;
+      text-decoration: none;
+      color: var(--brown);
+      transition: transform 0.3s;
+    }
+
+    .shop:hover {
+      transform: translateY(-6px);
+    }
+
+    .shop-icon {
+      font-size: 48px;
+      margin: 12px 0 20px;
+    }
+
+    .shop h2 {
+      font-size: 19px;
+      font-weight: normal;
+      margin: 0 0 10px;
+    }
+
+    .shop p {
+      font-size: 12px;
+      line-height: 1.7;
+      color: #9b8d80;
+    }
+
+    .shop small {
+      display: block;
+      margin-top: 18px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--green);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #a99c8e;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 600px) {
+      .welcome {
+        padding-top: 45px;
+      }
+
+      .welcome h1 {
+        font-size: 32px;
+      }
+
+      .street {
+        margin: 10px 12px 35px;
+        padding: 25px 12px;
+        border-radius: 90px 90px 14px 14px;
+      }
+
+      .shops {
+        grid-template-columns: 1fr;
+        max-width: 270px;
+      }
+
+      .shop {
+        padding: 15px;
+        border-radius: 75px 75px 12px 12px;
+      }
+
+      .shop-icon {
+        margin: 8px 0;
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="welcome">
+    <h1>A Little Corner</h1>
+    <p>A little place to find a little warmth.</p>
+  </header>
+
+  <main class="street">
+    <div class="street-title">A QUIET LITTLE STREET</div>
+
+    <div class="shops">
+
+      <a class="shop" href="https://littlebun369.github.io/nappy-cat/">
+        <div class="shop-icon">☁</div>
+        <h2>Nappy Space</h2>
+        <p>A place to rest<br>and find a little warmth.</p>
+        <small>COME IN</small>
+      </a>
+
+      <a class="shop" href="#">
+        <div class="shop-icon">♨</div>
+        <h2>Sip a Tea</h2>
+        <p>A little tea,<br>a little treat.</p>
+        <small>COME IN</small>
+      </a>
+
+      <a class="shop" href="#">
+        <div class="shop-icon">⌂</div>
+        <h2>Little Store</h2>
+        <p>A little something<br>from the wooden cabinet.</p>
+        <small>COME IN</small>
+      </a>
+
+    </div>
+  </main>
+
+  <footer>
+    THREE LITTLE PLACES · ONE LITTLE CORNER
+  </footer>
+
+</body>
+</html>
