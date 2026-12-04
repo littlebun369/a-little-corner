@@ -505,16 +505,26 @@ footer {
     opacity: 0;
   }
   15% {
-    opacity: 0.45;
+    opacity: 0.60;
   }
   85% {
-    opacity: 0.35;
+    opacity: 0.50;
   }
   100% {
     transform: translateY(100vh);
     opacity: 0;
   }
 }
+ /* ===== 彩虹雨滴（莫蘭迪） ===== */
+.rain span { width: 8px; height: 8px; }
+
+.rain span:nth-child(7n+1) { background: #c99a96; } /* 霧紅 */
+.rain span:nth-child(7n+2) { background: #d4aa86; } /* 杏橙 */
+.rain span:nth-child(7n+3) { background: #d9c58f; } /* 奶黃 */
+.rain span:nth-child(7n+4) { background: #a9b99a; } /* 鼠尾草綠 */
+.rain span:nth-child(7n+5) { background: #9fb8bd; } /* 霧青 */
+.rain span:nth-child(7n+6) { background: #9ba7c4; } /* 灰藍 */
+.rain span:nth-child(7n+7) { background: #b5a3c4; } /* 薰衣草紫 */
 </style>
 </head>
 
