@@ -546,7 +546,35 @@ footer {
     0 0 14px rgba(229, 201, 135, 0.45);
   animation: littleLamp 7s ease-in-out infinite;
 }
+.door-lamp::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #b9a8c9;
+  box-shadow:
+    0 0 6px rgba(185, 168, 201, 0.7),
+    0 0 13px rgba(185, 168, 201, 0.45);
+  animation: littlePurpleLamp 7s ease-in-out infinite;
+  animation-delay: 1.2s;
+}
 
+@keyframes littlePurpleLamp {
+  0%, 15%, 45%, 100% {
+    opacity: 0.25;
+    box-shadow: none;
+  }
+
+  25%, 35% {
+    opacity: 1;
+    box-shadow:
+      0 0 6px rgba(185, 168, 201, 0.9),
+      0 0 16px rgba(185, 168, 201, 0.65);
+  }
+}
 .shop.tea .door-lamp {
   animation-delay: 1.7s;
 }
