@@ -525,6 +525,50 @@ footer {
 .rain span:nth-child(7n+5) { background: #9fb8bd; } /* 霧青 */
 .rain span:nth-child(7n+6) { background: #9ba7c4; } /* 灰藍 */
 .rain span:nth-child(7n+7) { background: #b5a3c4; } /* 薰衣草紫 */
+
+
+/* Little Door Lamps */
+
+.shop-front {
+  position: relative;
+}
+
+.door-lamp {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e5c987;
+  box-shadow:
+    0 0 5px rgba(229, 201, 135, 0.7),
+    0 0 12px rgba(229, 201, 135, 0.45);
+  animation: littleLamp 5s ease-in-out infinite;
+}
+
+.shop.tea .door-lamp {
+  animation-delay: 1.7s;
+}
+
+.shop.store .door-lamp {
+  animation-delay: 3.2s;
+}
+
+@keyframes littleLamp {
+  0%, 15%, 45%, 100% {
+    opacity: 0.25;
+    box-shadow: none;
+  }
+
+  25%, 35% {
+    opacity: 1;
+    box-shadow:
+      0 0 6px rgba(229, 201, 135, 0.9),
+      0 0 16px rgba(229, 201, 135, 0.65);
+  }
+}
+
 </style>
 </head>
 
