@@ -6,4 +6,4 @@ Three little places, one little corner.
 
 - Nappy Space
 - Sip a Tea
-- Little Shop
+- Herbal One
