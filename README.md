@@ -7,3 +7,4 @@ Three little places, one little corner.
 - Nappy Space
 - Sip a Tea
 - Herbal One
+- Fury Ramen
