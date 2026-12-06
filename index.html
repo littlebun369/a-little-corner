@@ -597,6 +597,125 @@ footer {
   }
 }
 
+/* ===== Fury Ramen Japanese Street Stall ===== */
+
+.shop.ramen {
+  background: #c9a98d;
+  border-color: #a87560;
+}
+
+.shop.ramen .shop-front {
+  background: #e8d8c3;
+  border: 3px solid #a87560;
+  border-radius: 8px;
+}
+
+.shop.ramen .shop-sign {
+  background: #a94338;
+  color: #fff8e9;
+  border: 2px solid #d7a16f;
+  border-radius: 2px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.shop.ramen .door {
+  background: #493b32;
+  border: 5px solid #805b43;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 2px #b58c65;
+}
+
+/* Japanese noren curtain */
+.shop.ramen .door:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 3px;
+  right: 3px;
+  height: 43px;
+  border: none;
+  border-bottom: 3px solid #f0dfc7;
+  border-radius: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    #a94338 0 18px,
+    #f3e7d4 18px 20px
+  );
+  clip-path: polygon(
+    0 0, 100% 0, 100% 100%,
+    80% 88%, 60% 100%, 40% 88%,
+    20% 100%, 0 88%
+  );
+}
+
+.shop.ramen .door:after {
+  display: none;
+}
+
+.shop.ramen .door-knob {
+  background: #d5ad70;
+  border: 1px solid #f0d8a8;
+}
+
+/* Red Japanese lantern */
+.shop.ramen .door-lamp {
+  top: 12px;
+  right: 18px;
+  width: 29px;
+  height: 45px;
+  border-radius: 45% 45% 38% 38%;
+  background: #b94338;
+  border: 2px solid #e0a16d;
+  box-shadow:
+    0 0 9px rgba(185, 67, 56, 0.55),
+    0 0 18px rgba(185, 67, 56, 0.25);
+  animation: ramenLantern 3s ease-in-out infinite;
+}
+
+.shop.ramen .door-lamp:before {
+  content: "らーめん";
+  position: absolute;
+  inset: 4px 0;
+  color: #fff0d8;
+  font-size: 8px;
+  line-height: 1.2;
+  text-align: center;
+  writing-mode: vertical-rl;
+}
+
+.shop.ramen .door-lamp:after {
+  display: none;
+}
+
+.shop.ramen .shop-icon {
+  color: #a94338;
+  font-weight: bold;
+}
+
+.shop.ramen .enter {
+  color: #a94338;
+}
+
+@keyframes ramenLantern {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+
+/* Mobile lantern size */
+@media (max-width: 650px) {
+  .shop.ramen .door-lamp {
+    top: 3px;
+    right: 5px;
+    width: 19px;
+    height: 30px;
+  }
+
+  .shop.ramen .door-lamp:before {
+    font-size: 6px;
+  }
+}
+
 </style>
 </head>
 
