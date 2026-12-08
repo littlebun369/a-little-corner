@@ -844,6 +844,86 @@ footer {
   border-radius: 38px 38px 0 0;
 }
 
+/* ===== Alien Hotline ===== */
+
+.shop.alien {
+  background: #e2dce5;
+  border-color: #b5a8bd;
+}
+
+.shop.alien .shop-front {
+  background: #eee8e7;
+  border: 3px solid #b5a8bd;
+  border-radius: 80px 80px 5px 5px;
+}
+
+.shop.alien .shop-sign {
+  background: #c9bbd0;
+  color: #51475b;
+  border: 2px solid #b5a8bd;
+  letter-spacing: 1px;
+}
+
+.shop.alien .door {
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+  border: 5px solid #b5a8bd;
+  border-radius: 48px 48px 3px 3px;
+  box-shadow: inset 0 0 0 2px rgba(255,255,255,.5);
+}
+
+/* Universe behind transparent glass */
+
+.shop.alien .door:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 25% 28%, #f4e6d9 0 2px, transparent 3px),
+    radial-gradient(circle at 72% 22%, #e8d7ed 0 2px, transparent 3px),
+    radial-gradient(circle at 55% 65%, #f5e3c5 0 2px, transparent 3px),
+    radial-gradient(ellipse at 50% 45%, #8e829f, #777b96 45%, #555d78 100%);
+  opacity: .88;
+  animation: alienUniverse 12s ease-in-out infinite alternate;
+}
+
+.shop.alien .door:after {
+  content: "✦  ·  .  ✧";
+  position: absolute;
+  top: 25%;
+  left: 12%;
+  color: #f7e8d1;
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.shop.alien .door-knob {
+  background: #d7c5a5;
+  border: 1px solid #f2e5cc;
+  z-index: 2;
+}
+
+.shop.alien .door-lamp {
+  animation-delay: 4s;
+}
+
+.shop.alien .shop-icon,
+.shop.alien .enter {
+  color: #83728f;
+}
+
+@keyframes alienUniverse {
+  from { filter: hue-rotate(-8deg); }
+  to { filter: hue-rotate(12deg); }
+}
+
+@media (max-width: 650px) {
+  .shop.alien .shop-front {
+    border-radius: 45px 45px 5px 5px;
+  }
+}
+
 </style>
 </head>
 
