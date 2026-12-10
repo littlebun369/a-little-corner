@@ -8,5 +8,5 @@ SIX little places, one little corner.
 - Sip a Tea
 - Herbal One
 - Fury Ramen
-- Music One
-- Allien Hotline
+- La Ti Do
+- Interstellar
