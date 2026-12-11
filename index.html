@@ -879,6 +879,109 @@ footer {
   }
 }
 
+/* Little Corner Mailboxes */
+
+.corner-mailbox {
+  position: absolute;
+  bottom: 14px;
+  width: 40px;
+  height: 53px;
+  display: block;
+  border-radius: 15px 15px 5px 5px;
+  text-decoration: none;
+  z-index: 5;
+  box-shadow: 0 3px 5px rgba(65, 60, 65, .18);
+  transition: transform .2s ease;
+}
+
+.corner-mailbox:hover {
+  transform: translateY(-3px);
+}
+
+.mailbox-red {
+  left: 12%;
+  background: linear-gradient(110deg, #c77b75, #a94f4d);
+  border: 1px solid #8e4845;
+  color: #f8e9dc;
+}
+
+.mailbox-blue {
+  left: 32%;
+  background: linear-gradient(110deg, #8196b2, #526783);
+  border: 1px solid #425671;
+  color: #e9edf3;
+}
+
+.mailbox-dome {
+  position: absolute;
+  top: -9px;
+  left: -1px;
+  width: 40px;
+  height: 19px;
+  border-radius: 50% 50% 5px 5px;
+  background: inherit;
+  border: inherit;
+}
+
+.mailbox-slot {
+  position: absolute;
+  top: 19px;
+  left: 7px;
+  width: 24px;
+  height: 5px;
+  border-radius: 5px;
+  background: rgba(45, 45, 55, .65);
+}
+
+.mailbox-label {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 7px;
+  letter-spacing: 1px;
+  color: inherit;
+}
+
+.mailbox-post {
+  position: absolute;
+  left: 16px;
+  bottom: -10px;
+  width: 8px;
+  height: 11px;
+  background: #968c82;
+  border-radius: 0 0 2px 2px;
+}
+
+@media (max-width: 650px) {
+  .corner-mailbox {
+    width: 36px;
+    height: 49px;
+    bottom: 13px;
+  }
+
+  .mailbox-dome {
+    width: 36px;
+  }
+
+  .mailbox-slot {
+    left: 6px;
+    width: 22px;
+    top: 17px;
+  }
+
+  .mailbox-label {
+    top: 28px;
+    font-size: 6px;
+  }
+
+  .mailbox-post {
+    left: 14px;
+  }
+}
+
 </style>
 </head>
 
