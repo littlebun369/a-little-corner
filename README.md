@@ -7,6 +7,6 @@ SIX little places, one little corner.
 - Nap Nook
 - Sip a Tea
 - Herbal One
-- Fury Ramen
+- Food Court
 - Music Box
 - Interstellar
