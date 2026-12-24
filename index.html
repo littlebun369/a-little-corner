@@ -980,6 +980,85 @@ footer {
   .mailbox-post {
     left: 14px;
   }
+ /* Mailbox interaction */
+button.corner-mailbox {
+  padding: 0;
+  cursor: pointer;
+  appearance: none;
+}
+
+.mailbox-dialog {
+  width: min(90%, 390px);
+  border: 1px solid #d8c9b9;
+  border-radius: 18px;
+  padding: 25px;
+  background: #f8f4ed;
+  color: #665b52;
+  box-shadow: 0 12px 35px rgba(50,40,35,.2);
+}
+
+.mailbox-dialog::backdrop {
+  background: rgba(45, 42, 45, .45);
+}
+
+.mailbox-dialog h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+.mailbox-dialog p {
+  text-align: center;
+  font-size: 13px;
+  color: #8c8178;
+}
+
+.mailbox-dialog label {
+  display: block;
+  font-size: 13px;
+  margin: 13px 0 5px;
+}
+
+.mailbox-dialog input,
+.mailbox-dialog textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ded4c9;
+  border-radius: 8px;
+  background: #fffdf9;
+  font: inherit;
+}
+
+.mailbox-dialog textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.mailbox-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+
+.mailbox-actions button {
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 17px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.mailbox-send {
+  background: #a96c63;
+  color: white;
+}
+
+.mailbox-close {
+  background: #e8e0d6;
+  color: #665b52;
+}
 }
 
 </style>
@@ -1139,13 +1218,19 @@ footer {
   <span class="susu-pop-meow">meow</span>
      </div>
 </div>
-<!-- Red Mailbox -->
-  <div class="corner-mailbox mailbox-red" aria-hidden="true">
-    <span class="mailbox-dome"></span>
-    <span class="mailbox-slot"></span>
-    <span class="mailbox-label">MAIL</span>
-    <span class="mailbox-post"></span>
-  </div>
+
+  <!-- Red Mailbox -->
+<button type="button"
+        class="corner-mailbox mailbox-red"
+        aria-label="Open mailbox"
+        onclick="document.getElementById('mailboxDialog').showModal()">
+
+  <span class="mailbox-dome"></span>
+  <span class="mailbox-slot"></span>
+  <span class="mailbox-label">MAIL</span>
+  <span class="mailbox-post"></span>
+
+</button>
 
   <!-- Blue Mailbox -->
   <div class="corner-mailbox mailbox-blue" aria-hidden="true">
@@ -1157,6 +1242,52 @@ footer {
   </div>
 </main>
 
+<!-- Little Mailbox Form -->
+<dialog class="mailbox-dialog" id="mailboxDialog">
+
+  <h2>A Little Mailbox</h2>
+  <p>Leave a little note in our corner.</p>
+
+  <form action="https://formspree.io/f/mbgypnyp"
+        method="POST">
+
+    <input type="hidden"
+           name="_subject"
+           value="A Little Corner - A Message">
+
+    <label for="mail-name">Name (optional)</label>
+    <input type="text"
+           id="mail-name"
+           name="name">
+
+    <label for="mail-email">Email (optional)</label>
+    <input type="email"
+           id="mail-email"
+           name="email">
+
+    <label for="mail-message">Your message</label>
+    <textarea id="mail-message"
+              name="message"
+              placeholder="Write something here..."
+              required></textarea>
+
+    <div class="mailbox-actions">
+
+      <button type="button"
+              class="mailbox-close"
+              onclick="document.getElementById('mailboxDialog').close()">
+        Close
+      </button>
+
+      <button type="submit" class="mailbox-send">
+        Send
+      </button>
+
+    </div>
+
+  </form>
+</dialog>
+ 
 <div class="little-note">
   Take your time.<br>
   There's no need to hurry here.
